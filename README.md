@@ -10,7 +10,7 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-14 PRs merged across 7 projects. Small, well-tested fixes from real reproductions.
+15 PRs merged across 8 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
@@ -24,6 +24,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | [Effect](https://github.com/Effect-TS/effect) | [#10936](https://github.com/Effect-TS/effect/pull/10936) · [#10638](https://github.com/Effect-TS/effect/pull/10638) |
 | [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
 | [marked](https://github.com/markedjs/marked) | [#4285](https://github.com/markedjs/marked/pull/4285) |
+| [UnoCSS](https://github.com/unocss/unocss) | [#5479](https://github.com/unocss/unocss/pull/5479) |
 
 [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ayuyongyan29-dev)
 
