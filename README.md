@@ -10,7 +10,7 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-15 PRs merged across 8 projects. Small, well-tested fixes from real reproductions.
+16 PRs merged across 9 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
@@ -20,6 +20,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | **Languages & runtimes** | |
 | [Nim](https://github.com/nim-lang/Nim) | [#26819](https://github.com/nim-lang/Nim/pull/26819) |
 | [mruby](https://github.com/mruby/mruby) | [#7858](https://github.com/mruby/mruby/pull/7858) · [#7849](https://github.com/mruby/mruby/pull/7849) · [#7847](https://github.com/mruby/mruby/pull/7847) |
+| [Crystal](https://github.com/crystal-lang/crystal) | [#18057](https://github.com/crystal-lang/crystal/pull/18057) |
 | **Web & JS tooling** | |
 | [Effect](https://github.com/Effect-TS/effect) | [#10936](https://github.com/Effect-TS/effect/pull/10936) · [#10638](https://github.com/Effect-TS/effect/pull/10638) |
 | [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
