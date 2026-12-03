@@ -10,7 +10,7 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-16 PRs merged across 9 projects. Small, well-tested fixes from real reproductions.
+17 PRs merged across 9 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
@@ -23,7 +23,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | [Crystal](https://github.com/crystal-lang/crystal) | [#18057](https://github.com/crystal-lang/crystal/pull/18057) |
 | **Web & JS tooling** | |
 | [Effect](https://github.com/Effect-TS/effect) | [#10936](https://github.com/Effect-TS/effect/pull/10936) · [#10638](https://github.com/Effect-TS/effect/pull/10638) |
-| [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
+| [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | [#944](https://github.com/fastify/fast-json-stringify/pull/944) · [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
 | [marked](https://github.com/markedjs/marked) | [#4285](https://github.com/markedjs/marked/pull/4285) |
 | [UnoCSS](https://github.com/unocss/unocss) | [#5479](https://github.com/unocss/unocss/pull/5479) |
 
