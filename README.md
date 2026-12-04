@@ -10,7 +10,7 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-20 PRs merged across 12 projects. Small, well-tested fixes from real reproductions.
+21 PRs merged across 12 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
@@ -28,7 +28,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | [UnoCSS](https://github.com/unocss/unocss) | [#5479](https://github.com/unocss/unocss/pull/5479) |
 | [Croner](https://github.com/Hexagon/croner) | [#477](https://github.com/Hexagon/croner/pull/477) |
 | [Gronx](https://github.com/adhocore/gronx) | [#93](https://github.com/adhocore/gronx/pull/93) · [v1.20.15 release](https://github.com/adhocore/gronx/releases/tag/v1.20.15) |
-| [drawcast.me](https://github.com/drawcast-org/drawcast.me) | [#64](https://github.com/drawcast-org/drawcast.me/pull/64) |
+| [drawcast.me](https://github.com/drawcast-org/drawcast.me) | [#65](https://github.com/drawcast-org/drawcast.me/pull/65) · [#64](https://github.com/drawcast-org/drawcast.me/pull/64) |
 
 [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ayuyongyan29-dev)
 
