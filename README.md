@@ -10,7 +10,7 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-18 PRs merged across 10 projects. Small, well-tested fixes from real reproductions.
+19 PRs merged across 11 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
@@ -27,6 +27,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | [marked](https://github.com/markedjs/marked) | [#4285](https://github.com/markedjs/marked/pull/4285) |
 | [UnoCSS](https://github.com/unocss/unocss) | [#5479](https://github.com/unocss/unocss/pull/5479) |
 | [Croner](https://github.com/Hexagon/croner) | [#477](https://github.com/Hexagon/croner/pull/477) |
+| [Gronx](https://github.com/adhocore/gronx) | [#93](https://github.com/adhocore/gronx/pull/93) · [v1.20.15 release](https://github.com/adhocore/gronx/releases/tag/v1.20.15) |
 
 [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ayuyongyan29-dev)
 
