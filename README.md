@@ -10,12 +10,12 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-17 PRs merged across 9 projects. Small, well-tested fixes from real reproductions.
+18 PRs merged across 10 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
 | **Apps & AI** | |
-| [LobeHub](https://github.com/lobehub/lobehub) | [#21517](https://github.com/lobehub/lobehub/pull/21517) |
+| [LobeHub](https://github.com/lobehub/lobehub) | [#21517](https://github.com/lobehub/lobehub/pull/21517) · [v2.3.7 release](https://github.com/lobehub/lobehub/releases/tag/v2.3.7) |
 | [HeyForm](https://github.com/heyform/heyform) | [#406](https://github.com/heyform/heyform/pull/406) · [#401](https://github.com/heyform/heyform/pull/401) · [#393](https://github.com/heyform/heyform/pull/393) · [#391](https://github.com/heyform/heyform/pull/391) · [#380](https://github.com/heyform/heyform/pull/380) |
 | **Languages & runtimes** | |
 | [Nim](https://github.com/nim-lang/Nim) | [#26819](https://github.com/nim-lang/Nim/pull/26819) |
@@ -26,6 +26,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | [#944](https://github.com/fastify/fast-json-stringify/pull/944) · [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
 | [marked](https://github.com/markedjs/marked) | [#4285](https://github.com/markedjs/marked/pull/4285) |
 | [UnoCSS](https://github.com/unocss/unocss) | [#5479](https://github.com/unocss/unocss/pull/5479) |
+| [Croner](https://github.com/Hexagon/croner) | [#477](https://github.com/Hexagon/croner/pull/477) |
 
 [All my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ayuyongyan29-dev)
 
