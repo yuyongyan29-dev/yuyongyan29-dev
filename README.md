@@ -10,7 +10,7 @@ I care about useful developer tools, local-first agents, and the small details t
 
 ## Open source
 
-21 PRs merged across 12 projects. Small, well-tested fixes from real reproductions.
+22 PRs merged across 12 projects. Small, well-tested fixes from real reproductions.
 
 | Project | PRs |
 | --- | --- |
@@ -19,7 +19,7 @@ I care about useful developer tools, local-first agents, and the small details t
 | [HeyForm](https://github.com/heyform/heyform) | [#406](https://github.com/heyform/heyform/pull/406) · [#401](https://github.com/heyform/heyform/pull/401) · [#393](https://github.com/heyform/heyform/pull/393) · [#391](https://github.com/heyform/heyform/pull/391) · [#380](https://github.com/heyform/heyform/pull/380) |
 | **Languages & runtimes** | |
 | [Nim](https://github.com/nim-lang/Nim) | [#26819](https://github.com/nim-lang/Nim/pull/26819) |
-| [mruby](https://github.com/mruby/mruby) | [#7858](https://github.com/mruby/mruby/pull/7858) · [#7849](https://github.com/mruby/mruby/pull/7849) · [#7847](https://github.com/mruby/mruby/pull/7847) |
+| [mruby](https://github.com/mruby/mruby) | [#7928](https://github.com/mruby/mruby/pull/7928) · [#7858](https://github.com/mruby/mruby/pull/7858) · [#7849](https://github.com/mruby/mruby/pull/7849) · [#7847](https://github.com/mruby/mruby/pull/7847) |
 | [Crystal](https://github.com/crystal-lang/crystal) | [#18057](https://github.com/crystal-lang/crystal/pull/18057) |
 | **Web & JS tooling** | |
 | [Effect](https://github.com/Effect-TS/effect) | [#10936](https://github.com/Effect-TS/effect/pull/10936) · [#10638](https://github.com/Effect-TS/effect/pull/10638) |
