@@ -1,6 +1,6 @@
 # yanyan
 
-Product manager in Hangzhou. I like building developer tools and fixing the small bugs that make software misbehave.
+Software engineer in Hangzhou. I like building developer tools and fixing the small bugs that make software misbehave.
 
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,c,ruby,nim,crystal,react,nodejs&perline=11" alt="TypeScript, JavaScript, Python, Rust, Go, C, Ruby, Nim, Crystal, React, Node.js" />
