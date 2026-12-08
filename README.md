@@ -6,20 +6,51 @@ Software engineer in Hangzhou. I like building developer tools and fixing the sm
   <img src="https://skillicons.dev/icons?i=ts,js,py,rust,go,c,ruby,nim,crystal,react,nodejs&perline=11" alt="TypeScript, JavaScript, Python, Rust, Go, C, Ruby, Nim, Crystal, React, Node.js" />
 </p>
 
-## Open source
+## 🏆 Merged Into Flagship Open-Source Projects (5K+ ⭐)
 
-22 merged PRs across 12 projects · [all my pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ayuyongyan29-dev)
+<p align="center">
+  <img src="https://img.shields.io/badge/FLAGSHIP_REPOSITORIES-8-8957e5?style=for-the-badge" alt="Flagship Repositories: 8" />
+  <img src="https://img.shields.io/badge/MERGED_PRS-16-2ea043?style=for-the-badge" alt="Merged PRs: 16" />
+  <img src="https://img.shields.io/badge/COMBINED_STARS-214K%2B-f5c518?style=for-the-badge" alt="Combined Stars: 214K+" />
+</p>
 
-<table width="100%">
-<tr>
-<td valign="top" width="50%">
-<b>Apps</b><br><b><a href="https://github.com/lobehub/lobehub">LobeHub</a></b> · <a href="https://github.com/lobehub/lobehub/pull/21517">#21517</a> · <a href="https://github.com/lobehub/lobehub/releases/tag/v2.3.7">v2.3.7 release</a><br><b><a href="https://github.com/heyform/heyform">HeyForm</a></b> · <a href="https://github.com/heyform/heyform/pull/406">#406</a> · <a href="https://github.com/heyform/heyform/pull/401">#401</a> · <a href="https://github.com/heyform/heyform/pull/393">#393</a> · <a href="https://github.com/heyform/heyform/pull/391">#391</a> · <a href="https://github.com/heyform/heyform/pull/380">#380</a><br><br><b>Languages &amp; runtimes</b><br><b><a href="https://github.com/nim-lang/Nim">Nim</a></b> · <a href="https://github.com/nim-lang/Nim/pull/26819">#26819</a><br><b><a href="https://github.com/mruby/mruby">mruby</a></b> · <a href="https://github.com/mruby/mruby/pull/7928">#7928</a> · <a href="https://github.com/mruby/mruby/pull/7858">#7858</a> · <a href="https://github.com/mruby/mruby/pull/7849">#7849</a> · <a href="https://github.com/mruby/mruby/pull/7847">#7847</a><br><b><a href="https://github.com/crystal-lang/crystal">Crystal</a></b> · <a href="https://github.com/crystal-lang/crystal/pull/18057">#18057</a>
-</td>
-<td valign="top" width="50%">
-<b>Web &amp; JS tooling</b><br><b><a href="https://github.com/Effect-TS/effect">Effect</a></b> · <a href="https://github.com/Effect-TS/effect/pull/10936">#10936</a> · <a href="https://github.com/Effect-TS/effect/pull/10638">#10638</a><br><b><a href="https://github.com/fastify/fast-json-stringify">fast-json-stringify</a></b> · <a href="https://github.com/fastify/fast-json-stringify/pull/944">#944</a> · <a href="https://github.com/fastify/fast-json-stringify/pull/941">#941</a><br><b><a href="https://github.com/markedjs/marked">marked</a></b> · <a href="https://github.com/markedjs/marked/pull/4285">#4285</a><br><b><a href="https://github.com/unocss/unocss">UnoCSS</a></b> · <a href="https://github.com/unocss/unocss/pull/5479">#5479</a><br><b><a href="https://github.com/Hexagon/croner">Croner</a></b> · <a href="https://github.com/Hexagon/croner/pull/477">#477</a><br><b><a href="https://github.com/adhocore/gronx">Gronx</a></b> · <a href="https://github.com/adhocore/gronx/pull/93">#93</a> · <a href="https://github.com/adhocore/gronx/releases/tag/v1.20.15">v1.20.15 release</a><br><b><a href="https://github.com/drawcast-org/drawcast.me">drawcast.me</a></b> · <a href="https://github.com/drawcast-org/drawcast.me/pull/65">#65</a> · <a href="https://github.com/drawcast-org/drawcast.me/pull/64">#64</a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <strong>Every pull request below was opened, reviewed, and merged by the project maintainers — verified contributions in repositories with 5,000+ GitHub stars.</strong>
+</p>
+
+### 🥇 The 50K+ ⭐ League
+
+| Project | ⭐ | Merged PRs |
+| :--- | :---: | :--- |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | ![Stars](https://img.shields.io/github/stars/lobehub/lobehub?style=social) | [#21517](https://github.com/lobehub/lobehub/pull/21517) |
+
+### 🚀 10K–50K ⭐
+
+| Project | ⭐ | Merged PRs |
+| :--- | :---: | :--- |
+| [markedjs/marked](https://github.com/markedjs/marked) | ![Stars](https://img.shields.io/github/stars/markedjs/marked?style=social) | [#4285](https://github.com/markedjs/marked/pull/4285) |
+| [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | ![Stars](https://img.shields.io/github/stars/crystal-lang/crystal?style=social) | [#18057](https://github.com/crystal-lang/crystal/pull/18057) |
+| [unocss/unocss](https://github.com/unocss/unocss) | ![Stars](https://img.shields.io/github/stars/unocss/unocss?style=social) | [#5479](https://github.com/unocss/unocss/pull/5479) |
+| [nim-lang/Nim](https://github.com/nim-lang/Nim) | ![Stars](https://img.shields.io/github/stars/nim-lang/Nim?style=social) | [#26819](https://github.com/nim-lang/Nim/pull/26819) |
+| [Effect-TS/effect](https://github.com/Effect-TS/effect) | ![Stars](https://img.shields.io/github/stars/Effect-TS/effect?style=social) | [#10936](https://github.com/Effect-TS/effect/pull/10936) · [#10638](https://github.com/Effect-TS/effect/pull/10638) |
+
+### 🌟 5K–10K ⭐
+
+| Project | ⭐ | Merged PRs |
+| :--- | :---: | :--- |
+| [heyform/heyform](https://github.com/heyform/heyform) | ![Stars](https://img.shields.io/github/stars/heyform/heyform?style=social) | [#406](https://github.com/heyform/heyform/pull/406) · [#401](https://github.com/heyform/heyform/pull/401) · [#393](https://github.com/heyform/heyform/pull/393) · [#391](https://github.com/heyform/heyform/pull/391) · [#380](https://github.com/heyform/heyform/pull/380) |
+| [mruby/mruby](https://github.com/mruby/mruby) | ![Stars](https://img.shields.io/github/stars/mruby/mruby?style=social) | [#7928](https://github.com/mruby/mruby/pull/7928) · [#7858](https://github.com/mruby/mruby/pull/7858) · [#7849](https://github.com/mruby/mruby/pull/7849) · [#7847](https://github.com/mruby/mruby/pull/7847) |
+
+### 🌱 More Open-Source Contributions
+
+| Project | ⭐ | Merged PRs |
+| :--- | :---: | :--- |
+| [fastify/fast-json-stringify](https://github.com/fastify/fast-json-stringify) | ![Stars](https://img.shields.io/github/stars/fastify/fast-json-stringify?style=social) | [#944](https://github.com/fastify/fast-json-stringify/pull/944) · [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
+| [Hexagon/croner](https://github.com/Hexagon/croner) | ![Stars](https://img.shields.io/github/stars/Hexagon/croner?style=social) | [#477](https://github.com/Hexagon/croner/pull/477) |
+| [adhocore/gronx](https://github.com/adhocore/gronx) | ![Stars](https://img.shields.io/github/stars/adhocore/gronx?style=social) | [#93](https://github.com/adhocore/gronx/pull/93) |
+| [drawcast-org/drawcast.me](https://github.com/drawcast-org/drawcast.me) | ![Stars](https://img.shields.io/github/stars/drawcast-org/drawcast.me?style=social) | [#65](https://github.com/drawcast-org/drawcast.me/pull/65) · [#64](https://github.com/drawcast-org/drawcast.me/pull/64) |
+
+[View all pull requests →](https://github.com/pulls?q=is%3Apr+author%3Ayuyongyan29-dev)
 
 ## Contact
 
