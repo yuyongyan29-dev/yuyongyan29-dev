@@ -47,6 +47,7 @@ Software engineer in Hangzhou. I like building developer tools and fixing the sm
 | :--- | :---: | :--- |
 | [fastify/fast-json-stringify](https://github.com/fastify/fast-json-stringify) | ![Stars](https://img.shields.io/github/stars/fastify/fast-json-stringify?style=social) | [#944](https://github.com/fastify/fast-json-stringify/pull/944) · [#941](https://github.com/fastify/fast-json-stringify/pull/941) |
 | [Hexagon/croner](https://github.com/Hexagon/croner) | ![Stars](https://img.shields.io/github/stars/Hexagon/croner?style=social) | [#477](https://github.com/Hexagon/croner/pull/477) |
+| [Hexagon/croner-rust](https://github.com/Hexagon/croner-rust) | ![Stars](https://img.shields.io/github/stars/Hexagon/croner-rust?style=social) | [#102](https://github.com/Hexagon/croner-rust/pull/102) |
 | [adhocore/gronx](https://github.com/adhocore/gronx) | ![Stars](https://img.shields.io/github/stars/adhocore/gronx?style=social) | [#93](https://github.com/adhocore/gronx/pull/93) |
 | [drawcast-org/drawcast.me](https://github.com/drawcast-org/drawcast.me) | ![Stars](https://img.shields.io/github/stars/drawcast-org/drawcast.me?style=social) | [#65](https://github.com/drawcast-org/drawcast.me/pull/65) · [#64](https://github.com/drawcast-org/drawcast.me/pull/64) |
 
