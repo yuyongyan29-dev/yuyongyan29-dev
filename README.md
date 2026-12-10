@@ -10,7 +10,7 @@ Software engineer in Hangzhou. I like building developer tools and fixing the sm
 
 <p align="center">
   <img src="https://img.shields.io/badge/FLAGSHIP_REPOSITORIES-8-8957e5?style=for-the-badge" alt="Flagship Repositories: 8" />
-  <img src="https://img.shields.io/badge/MERGED_PRS-16-2ea043?style=for-the-badge" alt="Merged PRs: 16" />
+  <img src="https://img.shields.io/badge/MERGED_PRS-17-2ea043?style=for-the-badge" alt="Merged PRs: 17" />
   <img src="https://img.shields.io/badge/COMBINED_STARS-214K%2B-f5c518?style=for-the-badge" alt="Combined Stars: 214K+" />
 </p>
 
@@ -29,7 +29,7 @@ Software engineer in Hangzhou. I like building developer tools and fixing the sm
 | Project | ⭐ | Merged PRs |
 | :--- | :---: | :--- |
 | [markedjs/marked](https://github.com/markedjs/marked) | ![Stars](https://img.shields.io/github/stars/markedjs/marked?style=social) | [#4285](https://github.com/markedjs/marked/pull/4285) |
-| [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | ![Stars](https://img.shields.io/github/stars/crystal-lang/crystal?style=social) | [#18057](https://github.com/crystal-lang/crystal/pull/18057) |
+| [crystal-lang/crystal](https://github.com/crystal-lang/crystal) | ![Stars](https://img.shields.io/github/stars/crystal-lang/crystal?style=social) | [#18107](https://github.com/crystal-lang/crystal/pull/18107) · [#18057](https://github.com/crystal-lang/crystal/pull/18057) |
 | [unocss/unocss](https://github.com/unocss/unocss) | ![Stars](https://img.shields.io/github/stars/unocss/unocss?style=social) | [#5479](https://github.com/unocss/unocss/pull/5479) |
 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | ![Stars](https://img.shields.io/github/stars/nim-lang/Nim?style=social) | [#26819](https://github.com/nim-lang/Nim/pull/26819) |
 | [Effect-TS/effect](https://github.com/Effect-TS/effect) | ![Stars](https://img.shields.io/github/stars/Effect-TS/effect?style=social) | [#10936](https://github.com/Effect-TS/effect/pull/10936) · [#10638](https://github.com/Effect-TS/effect/pull/10638) |
